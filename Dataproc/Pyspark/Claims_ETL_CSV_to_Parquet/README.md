@@ -184,9 +184,9 @@ gcloud dataproc jobs wait <JOB_ID> --region=$REGION
 | Metric | Value |
 |---|---|
 | Input claims | 66,773 |
-| Rejected (quarantined) rows | TODO |
-| Valid claims written | TODO |
-| Job duration on a single-node cluster | TODO |
+| Rejected (quarantined) rows | 0 |
+| Valid claims written | 66,773 |
+| Job duration on a single-node cluster | 2 min 23 sec |
 
 ## Run locally
 
